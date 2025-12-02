@@ -411,7 +411,7 @@ containers:
     image: 000000000.dkr.ecr.ap-northeast-1.amazonaws.com/torico/myapp
     imagePullPolicy: Always
 imagePullSecrets:
-  - name: ecr-credeintial
+  - name: ecr-credential
 ```
 
 このようにして、ecr-credential を作る時は、python スクリプトでこのように作っています。
@@ -424,7 +424,7 @@ imagePullSecrets:
 import subprocess
 
 namespace = 'torico'
-secret_name = 'ecr-credeintial'
+secret_name = 'ecr-credential'
 aws_region = 'ap-northeast-1'
 docker_server = 'https://00000000.dkr.ecr.ap-northeast-1.amazonaws.com'
 
